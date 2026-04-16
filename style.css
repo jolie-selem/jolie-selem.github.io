@@ -1,0 +1,465 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+
+    background-color: #e5e7e9;
+    width: 100%;
+}
+
+main nav {
+    background-color: #1d458f;
+    display: flex;
+    justify-content: space-between;
+    padding: 2% 3% 2% 3%;
+}
+
+main nav h3 {
+    font-size: 22px;
+    color: white;
+}
+
+main nav ul {
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+}
+
+main nav ul li {
+    list-style: none;
+    text-transform: capitalize;
+    transition: all 0.5s;
+}
+
+main nav ul li:hover {
+    transform: scale(1.1);
+}
+
+main nav ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    transition: all 1s;
+}
+
+main nav ul li a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* home page */
+.sec_home{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.sec_home .container{
+    width: 80%;
+    margin:5% auto;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+ 
+}
+main .sec_home .container .header_img , main .sec_home .container .header_text{
+    width: 50%;
+    padding-inline: 10px;
+    box-sizing: border-box;
+}
+main .sec_home .container .header_text h1{
+  color: #0f244d;
+  text-transform: capitalize;
+    
+}
+main .sec_home .container .header_text p{
+  color: #0f244d;
+padding: 30px 0;
+text-transform: capitalize;}
+main .sec_home .container .header_text .buttons button {
+    padding: 10px 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(14, 36, 77);
+  transition: all 1s;
+  margin:5px 5px;
+}
+main .sec_home .container .header_text .buttons button:hover{
+    background-color: black;
+    transform: scale(1.1);
+}
+main .sec_home .container .header_text .buttons button a{
+text-decoration: none;
+color: white;
+}
+
+.sec_home .container .header_img img{
+    width: 100%;
+}
+
+/* my courses page */
+header .container {
+    width: 60%;
+    margin: 0px auto;
+    position: relative;
+}
+
+header .container .courses_table {
+    border: none;
+    width: 100%;
+    height: 50vh;
+    position: absolute;
+    top: 100px;
+    background-color: white;
+    color: white;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.5);
+    padding: 2px 3px;
+}
+
+header .container .courses_table th {
+    padding: 10px 10px;
+    border-radius: 5px;
+}
+
+header .container .courses_table td {
+    text-align: center;
+    transition: all 1s;
+    color: #333;
+    border-radius: 5px;
+}
+
+table tr:nth-child(1) th:nth-child(1) {
+    background-color: rgb(25, 25, 104);
+}
+
+table tr:nth-child(1) th:nth-child(2) {
+    background-color: #1d458f;
+}
+
+table tr:nth-child(1) th:nth-child(3) {
+    background-color: #2660cc;
+}
+
+table tr:nth-child(1) th:nth-child(4) {
+    background-color: #4a90e2;
+}
+
+table tr,
+td {
+    background-color: rgba(204, 210, 216, 0.3);
+}
+
+header .container .courses_table td:hover {
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+/* add course page */
+main .add {
+    background-color: rgba(29, 69, 143, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    width: 30%;
+    /* height: 70%; */
+    justify-content: center;
+    align-content: center;
+    position: absolute;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.3);
+}
+
+main .add h3 {
+    margin-block: 15px;
+    color: #0f244d;
+}
+
+main .add form {
+    margin-block: 2%;
+    width: 75%;
+}
+
+main .add form label {
+    font-size: 17px;
+}
+
+main .add form input {
+    padding-block: 10px;
+    padding-left: 5px;
+    width: 100%;
+    margin: 10px 0;
+    border: none;
+    border: 1px solid rgb(49, 48, 48);
+    border-radius: 4px;
+}
+
+main .add form input:hover {
+    border: 1px solid rgb(29, 69, 143);
+}
+
+main .add form button {
+    margin-block: 15px;
+    padding-block: 9px;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(14, 36, 77);
+    color: white;
+    box-shadow: 5px 5px 30px rgba(255, 255, 255, 0.2);
+    transition: all 1s;
+}
+
+main .add form button:hover {
+    background-color: black;
+    color: white;
+    display: inline-block;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* contact us */
+main .contact {
+    background-color: rgba(29, 69, 143, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    width: 27%;
+    justify-content: center;
+    align-content: center;
+    position: absolute;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.3);
+}
+
+main .contact form {
+    margin-block: 2%;
+    width: 75%;
+    height: 85%;
+}
+
+main .contact form .email,
+main .contact form .userName,
+main .contact form .message {
+    position: relative;
+}
+
+main .contact form .email i,
+main .contact form .userName i,
+main .contact form .message i {
+    position: absolute;
+    top: 50%;
+    left: 2%;
+    transform: translateY(-50%);
+    color: #51555e;
+
+}
+
+main .contact form input {
+    padding-block: 10px;
+    padding-left: 30px;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 10px 0;
+    border: none;
+    border: 1px solid rgb(49, 48, 48);
+    border-radius: 20px;
+}
+
+main .contact form input:hover {
+    border: 1px solid rgb(29, 69, 143);
+}
+
+main .contact form input:hover i {
+    z-index: -1;
+}
+
+main .contact form button {
+    margin-block: 15px;
+    padding-block: 9px;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgb(14, 36, 77);
+    color: white;
+    box-shadow: 5px 5px 30px rgba(255, 255, 255, 0.2);
+
+    transition: all 1s;
+}
+
+main .contact form button:hover {
+    background-color: black;
+    color: white;
+    display: inline-block;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+main .contact h3 {
+    margin-top: 15px;
+    color: #0f244d;
+}
+/* start footer */
+footer .license {
+    background-color: #1d458f;
+    border-block: #e4dddd 1px solid;
+    padding-block: 30px;
+    text-align: center;
+    margin-top: 85vh;
+
+}
+
+footer .license p {
+    color: white;
+    font-size: 13px;
+
+}
+
+footer .license p a {
+    color: black;
+    text-decoration: none;
+    transition: all 0.7s;
+}
+
+footer .license p a:hover {
+    text-decoration: underline;
+}
+.home_footer .license{
+ margin-top: 10vh ;
+}
+/* end footer */
+@media only screen and  (max-width: 1010px) {
+    main .add,
+    main .contact {
+        background-color: rgba(29, 69, 143, 0.5);
+        width: 40%;
+    }
+
+    main .add form,
+    main .contact form {
+        width: 85%;
+
+    }
+}
+
+@media only screen and (max-width: 820px) {
+    h3 {
+        padding-top: 3%;
+    }
+
+    main nav ul {
+        width: 55%;
+        padding: 3% 3% 2% 3%;
+    }
+
+    main .add,
+    main .contact {
+        background-color: rgba(29, 69, 143, 0.5);
+        width: 70%;
+        margin-top: 10%;
+
+
+    }
+
+    main .add form,
+    main .contact form {
+        width: 85%;
+
+    }
+
+    footer .license {
+       margin-top: 80%;
+    }
+    main .sec_home .container {
+        margin-top: 10%;
+    }
+}
+
+@media only screen and (max-width: 680px) {
+    main nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h3 {
+        padding-top: 5%;
+
+    }
+
+    main nav ul {
+        padding: 5% 3% 2% 20%;
+        width: 65%;
+    }
+
+    main .add,
+    main .contact {
+        width: 80%;
+         margin-top: 20%; 
+        background-color: rgba(29, 69, 143, 0.5);
+    }
+
+    main .add form,
+    main .contact form {
+        width: 85%;
+
+    }
+
+    footer .license{
+       margin-top: 90%;
+    }
+  
+}
+@media only screen and (max-width: 520px) {
+    main nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h3 {
+        padding-top: 5%;
+
+    }
+
+    main nav ul {
+        padding: 5% 3% 2% 20%;
+        width: 65%;
+    }
+
+    main .add,
+    main .contact {
+        width: 80%;
+         margin-top: 20%; 
+        background-color: rgba(29, 69, 143, 0.5);
+    }
+
+    main .add form,
+    main .contact form {
+        width: 85%;
+
+    }
+
+    footer .license{
+       margin-top: 110%;
+    }
+}
+@media only screen and (max-width: 430px) {
+    footer .license{
+       margin-top: 130%;
+    }
+}
+@media only screen and (max-width: 360px) {
+   
+    footer .license{
+       margin-top: 170%;
+    }
+}
+@media only screen and (max-width: 290px) {
+   
+    footer .license{
+       margin-top: 190%;
+    }
+}
